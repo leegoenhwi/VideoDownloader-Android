@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Video Downloader</string>
+    <string name="tab_download">Download</string>
+    <string name="tab_files">My files</string>
+    <string name="about">About</string>
+
+    <string name="home_intro">Paste a link to a video file, or to a web page that contains one. You can also share a link to this app from your browser.</string>
+    <string name="url_label">Video or page address</string>
+    <string name="paste">Paste</string>
+    <string name="clear">Clear</string>
+    <string name="find_video">Find video</string>
+    <string name="analyzing">Looking for videos…</string>
+    <plurals name="found_videos">
+        <item quantity="one">%1$d video found</item>
+        <item quantity="other">%1$d videos found</item>
+    </plurals>
+    <string name="download">Download</string>
+    <string name="unknown_size">Unknown size</string>
+
+    <string name="error_invalid_url">Enter a valid web address (https://…).</string>
+    <string name="error_blocked_site">This site doesn\'t allow downloads in its terms of service, so it isn\'t supported (for example, YouTube).</string>
+    <string name="error_streaming">This video is streamed in segments (HLS/DASH) and can\'t be saved as a single file.</string>
+    <string name="error_no_video">No downloadable video was found at this address.</string>
+    <string name="error_http">The server refused the request.</string>
+    <string name="error_network">Couldn\'t connect. Check your connection and try again.</string>
+    <string name="error_enqueue">The download couldn\'t be started.</string>
+    <string name="download_started">Downloading %1$s</string>
+    <string name="view_downloads">View</string>
+    <string name="storage_permission_needed">Storage permission is needed to save videos on this version of Android.</string>
+
+    <string name="notice_title">Download responsibly</string>
+    <string name="notice_body">Only download videos that you own or have permission to save. Downloading copyrighted content without permission may be illegal. YouTube is not supported.</string>
+
+    <string name="disclaimer_title">Before you start</string>
+    <string name="disclaimer_body">This app saves video files from links you provide.\n\n• Only download content that you own, that is in the public domain, or that the rights holder allows you to save.\n\n• Respect each website\'s terms of service. Sites that prohibit downloading, such as YouTube, are not supported.\n\n• You are responsible for how you use the files you download.</string>
+    <string name="disclaimer_accept">I agree</string>
+    <string name="disclaimer_decline">Exit</string>
+
+    <string name="downloads_empty">No downloads yet</string>
+    <string name="status_pending">Waiting…</string>
+    <string name="status_running">Downloading</string>
+    <string name="status_paused">Paused, waiting for network</string>
+    <string name="status_failed">Failed</string>
+    <string name="status_done">Completed</string>
+    <string name="share">Share</string>
+    <string name="delete">Delete</string>
+    <string name="cancel">Cancel</string>
+    <string name="delete_title">Delete this download?</string>
+    <string name="delete_body">“%1$s” will be removed from this list and the file will be deleted from your device.</string>
+    <string name="no_app_to_open">No app found to open this.</string>
+
+    <string name="about_version">Version %1$s</string>
+    <string name="about_body">Videos are saved to the Movies/VideoDownloader folder on your device. This app has no ads or analytics and doesn\'t collect any personal data.</string>
+    <string name="privacy_policy">Privacy policy</string>
+    <string name="close">Close</string>
+</resources>
