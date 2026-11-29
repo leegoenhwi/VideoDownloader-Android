@@ -5,6 +5,7 @@ import android.content.Context
 import android.database.Cursor
 import android.net.Uri
 import android.os.Environment
+import androidx.core.net.toUri
 
 enum class DownloadStatus { PENDING, RUNNING, PAUSED, SUCCESSFUL, FAILED }
 
@@ -27,7 +28,7 @@ class DownloadRepository(context: Context) {
     private val downloadManager = context.getSystemService(DownloadManager::class.java)
 
     fun enqueue(candidate: VideoCandidate, userAgent: String): Long {
-        val request = DownloadManager.Request(Uri.parse(candidate.url))
+        val request = DownloadManager.Request(candidate.url.toUri())
             .setTitle(candidate.fileName)
             .setDescription(UrlPolicy.hostOf(candidate.url).orEmpty())
             .setMimeType(candidate.mimeType)

@@ -5,6 +5,7 @@ import android.content.Context
 import android.content.Intent
 import android.net.Uri
 import android.widget.Toast
+import androidx.core.net.toUri
 import io.github.leegoenhwi.videodownloader.R
 
 object AppLinks {
@@ -28,7 +29,7 @@ fun shareFile(context: Context, uri: Uri, mimeType: String?) {
 }
 
 fun openWebPage(context: Context, url: String) {
-    startOrToast(context, Intent(Intent.ACTION_VIEW, Uri.parse(url)))
+    startOrToast(context, Intent(Intent.ACTION_VIEW, url.toUri()))
 }
 
 private fun startOrToast(context: Context, intent: Intent) {
